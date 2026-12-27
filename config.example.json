@@ -1,0 +1,7 @@
+{
+  "products":[{"url":"https://www.kmart.com.au/product/example-12345678/","quantity":1,"maxPrice":40}],
+  "polling":{"intervalSeconds":30,"maxRetries":3,"retryDelayMs":5000},
+  "api":{"timeout":15000},
+  "alerts":{"soundEnabled":true,"logToFile":false},
+  "checkout":{"enabled":false,"pauseAtPayment":true}
+}

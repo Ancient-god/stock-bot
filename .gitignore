@@ -1,0 +1,16 @@
+config.json
+.env*
+data/
+logs/
+node_modules/
+release/
+*.log
+*.zip
+*.mp4
+*.webm
+*.har
+*.pem
+*.key
+.vscode/
+playwright-report/
+test-results/

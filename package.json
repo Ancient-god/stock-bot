@@ -1,0 +1,18 @@
+{
+  "name": "stock-monitor-bot",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Stock monitoring with exact product matching and optional Playwright checkout assistance",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "demo": "node index.js --demo",
+    "test": "node --test bot.test.js browser.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "playwright": "1.59.1"
+  }
+}

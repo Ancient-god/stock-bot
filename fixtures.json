@@ -1,0 +1,28 @@
+[
+  {
+    "response": {
+      "results": [
+        {
+          "data": {
+            "variation_id": 12345678,
+            "price": "35",
+            "nationalInventory": false
+          }
+        }
+      ]
+    }
+  },
+  {
+    "response": {
+      "results": [
+        {
+          "data": {
+            "variation_id": 12345678,
+            "price": "35",
+            "nationalInventory": true
+          }
+        }
+      ]
+    }
+  }
+]
